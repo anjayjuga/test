@@ -16,3 +16,4 @@ final class ExampleTest extends TestCase
         $this->assertStringContainsString('hello', 'hello world');
     }
 }
+?>
